@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#123D72">
+<title>FAMA SARL — Soins & Hygiène</title>
+<style>
+:root{--blue:#123d72;--blue2:#1e5da1;--pale:#edf4fb;--ink:#1b2735;--muted:#667587;--line:#dce6f0}
+*{box-sizing:border-box}body{margin:0;background:#f7faff;color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+.top{background:var(--blue);color:white;text-align:center;padding:9px;font-size:13px}
+header{background:white;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:4}
+.nav{max-width:1080px;margin:auto;padding:15px 20px;display:flex;justify-content:space-between;align-items:center}
+.brand{font-weight:900;color:var(--blue);font-size:23px}.brand small{display:block;font-size:10px;letter-spacing:2px;color:#6a7c91}
+button,.btn{cursor:pointer;border:0;border-radius:30px;padding:11px 16px;font-weight:700}
+.primary{background:var(--blue);color:white}.secondary{background:var(--pale);color:var(--blue)}
+.hero{background:linear-gradient(120deg,#e8f1fb,#fff);padding:48px 20px}
+.wrap{max-width:1080px;margin:auto}.hero h1{color:var(--blue);font-size:clamp(34px,5vw,54px);line-height:1.08;margin:12px 0}
+.hero p{color:#53677e;line-height:1.65;max-width:570px}.eyebrow{color:var(--blue2);font-size:12px;letter-spacing:1.5px;font-weight:800;text-transform:uppercase}
+main{max-width:1080px;margin:auto;padding:38px 20px 65px}h2{color:var(--blue);margin:0 0 8px}.muted{color:var(--muted);line-height:1.5}
+.product{margin-top:22px;display:grid;grid-template-columns:minmax(0,360px) 1fr;background:white;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 8px 24px #123d720d}
+.photo{background:#edf3f9;display:flex;align-items:center;justify-content:center;padding:14px}.photo img{width:100%;height:100%;max-height:390px;object-fit:contain;border-radius:12px}
+.details{padding:25px}.details h3{font-size:25px;color:var(--blue);margin:10px 0}.price-options{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:20px 0}
+.price{border:1px solid var(--line);border-radius:14px;padding:15px;background:#fbfdff}.price strong{display:block;font-size:22px;color:var(--blue);margin:7px 0}
+.note{background:#fff8e8;border:1px solid #f0dfb6;color:#6c5422;padding:13px;border-radius:12px;font-size:13px;line-height:1.5;margin:16px 0}
+footer{background:var(--blue);color:white;padding:28px 20px}.foot{max-width:1080px;margin:auto;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.modal{display:none;position:fixed;inset:0;background:#07182ab8;z-index:10;align-items:center;justify-content:center;padding:15px}.modal.open{display:flex}
+.panel{background:white;border-radius:18px;padding:22px;width:min(500px,100%)}.panel h2{margin-bottom:14px}
+.field{display:block;margin:12px 0}.field span{display:block;font-size:13px;font-weight:bold;margin-bottom:6px}.field input,.field select{width:100%;padding:12px;border:1px solid var(--line);border-radius:9px}
+@media(max-width:700px){.product{grid-template-columns:1fr}.photo img{max-height:320px}.price-options{grid-template-columns:1fr}.details{padding:20px}}
+</style>
+</head>
+<body>
+<div class="top">Livraison à Abidjan et dans les autres villes de Côte d’Ivoire</div>
+<header><div class="nav"><a class="brand" href="#">FAMA SARL<small>SOINS • HYGIÈNE</small></a><a class="btn secondary" href="#produit">Voir le produit</a></div></header>
+<section class="hero"><div class="wrap"><div class="eyebrow">Bienvenue chez FAMA SARL</div><h1>Soins & hygiène,<br>en toute simplicité.</h1><p>Découvrez notre sélection de produits et contactez-nous pour vérifier la disponibilité et organiser votre livraison.</p><a class="btn primary" href="#produit">Découvrir le produit</a></div></section>
+<main id="produit">
+<div class="eyebrow">Catalogue FAMA SARL</div><h2>Produit disponible</h2><p class="muted">Prix communiqués par FAMA SARL. La disponibilité est à confirmer avant paiement.</p>
+<article class="product">
+<div class="photo"><img src="images/produit-01.jpeg" alt="Photo du produit présentée par FAMA SARL"></div>
+<div class="details">
+<div class="eyebrow">Soins — fiche à compléter</div>
+<h3>Zhikang Ning Bao Jian Gao</h3>
+<p class="muted">Nom provisoire relevé sur l’emballage photographié. Merci de confirmer l’orthographe commerciale exacte et les informations figurant sur la notice.</p>
+<div class="price-options">
+<div class="price">À l’unité<strong>4 000 FCFA</strong><button class="primary" onclick="order('1 unité',4000)">Commander</button></div>
+<div class="price">Paquet de 5<strong>20 000 FCFA</strong><button class="primary" onclick="order('1 paquet de 5',20000)">Commander</button></div>
+</div>
+<div class="note"><strong>Information importante :</strong> cette page ne formule aucune promesse de traitement ni d’efficacité médicale. Avant commercialisation, vérifiez la catégorie réglementaire, l’autorisation de vente, la notice, la composition, le fabricant et les précautions d’emploi du produit.</div>
+<p class="muted">Livraison : Abidjan et autres villes de Côte d’Ivoire. Frais et délais à confirmer avec notre équipe.</p>
+<button class="primary" onclick="order('Demande de renseignements',0)">Poser une question sur WhatsApp</button>
+</div></article>
+</main>
+<footer><div class="foot"><div><strong>FAMA SARL</strong><div style="font-size:13px;margin-top:6px">Soins & hygiène</div></div><div><strong>WhatsApp</strong><div style="margin-top:6px">07 59 87 60 33</div></div><div style="font-size:12px;max-width:360px">Wave et Orange Money : modalités de règlement communiquées après confirmation de la commande par FAMA SARL.</div></div></footer>
+<div class="modal" id="orderModal"><div class="panel"><div style="display:flex;justify-content:space-between;align-items:center"><h2>Votre commande</h2><button class="secondary" onclick="closeModal()">Fermer</button></div>
+<form id="form"><label class="field"><span>Nom</span><input id="name" required></label><label class="field"><span>Ville / commune</span><input id="city" required></label><label class="field"><span>Adresse ou point de livraison</span><input id="address" required></label><button class="primary" type="submit" style="width:100%">Envoyer sur WhatsApp</button></form></div></div>
+<script>
+const WA='2250759876033';let choice='',amount=0;
+function order(c,p){choice=c;amount=p;document.getElementById('orderModal').classList.add('open')}
+function closeModal(){document.getElementById('orderModal').classList.remove('open')}
+document.getElementById('form').addEventListener('submit',e=>{e.preventDefault();let n=document.getElementById('name').value,c=document.getElementById('city').value,a=document.getElementById('address').value;let msg=`Bonjour FAMA SARL, je souhaite ${choice} du produit Zhikang Ning Bao Jian Gao. Prix indiqué : ${amount?amount.toLocaleString('fr-FR')+' FCFA':'à confirmer'}. Nom : ${n}. Ville/commune : ${c}. Adresse : ${a}. Merci de confirmer la disponibilité, les frais de livraison et les modalités de paiement.`;window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(msg),'_blank')});
+</script>
+</body></html>
